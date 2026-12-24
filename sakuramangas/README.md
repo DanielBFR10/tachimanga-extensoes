@@ -19,7 +19,7 @@ O projeto completo está no diretório `src/pt/sakuramangas` da árvore de compi
 
 ## Teste no iPhone
 
-1. Baixe o [JAR experimental v1.6.1 — download direto](https://raw.githubusercontent.com/DanielBFR10/tachimanga-extensoes/2021ff421edc32b7a5d73a9596a5cf758a4dc0fb/sakuramangas/tachiyomi-pt.sakuramangas-v1.6.1.jar) pelo link direto. O endereço fica fixado no commit que adicionou o JAR.
+1. Baixe o [JAR experimental v1.6.1 — download direto](https://github.com/DanielBFR10/tachimanga-extensoes/releases/download/sakuramangas-v1.6.1/tachiyomi-pt.sakuramangas-v1.6.1.jar) pelo link direto. O endereço fica fixado no commit que adicionou o JAR.
 2. No TachiManga, abra **Browser → Extensions** e use a opção de adicionar extensão por arquivo. Escolha o `.jar` salvo no app Arquivos.
 3. Abra **Sakura Mangás (experimental)** e confira catálogo, pesquisa, lista completa de capítulos e um capítulo antigo. Um capítulo recente em `.bin` deve mostrar a mensagem de não suportado.
 4. Se o iPhone mostrar o JAR como ZIP no app Arquivos, preserve o nome com final `.jar` e importe o arquivo dentro do TachiManga; o JAR é um contêiner ZIP e não precisa ser descompactado.
