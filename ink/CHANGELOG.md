@@ -19,3 +19,7 @@ Não foram encontrados binários, código-fonte ou notas confiáveis das versõe
 
 
 
+
+## 1.6.6
+
+Fonte Ink com todas as estantes, seis fontes anteriores preservadas e icone incorporado ao JAR.

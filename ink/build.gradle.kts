@@ -6,7 +6,7 @@ plugins {
 
 keiyoushi {
     name = "Ink"
-    versionCode = 3
+    versionCode = 6
     contentWarning = ContentWarning.MIXED
 
     source {
@@ -45,9 +45,14 @@ keiyoushi {
         baseUrl = "https://www.ink.app.br"
     }
 
+    source {
+        name = "Ink — Tudo"
+        lang = "pt-BR"
+        baseUrl = "https://www.ink.app.br"
+    }
+
     deeplink {
         path("/arco/.*")
         path("/hq/.*")
     }
 }
-

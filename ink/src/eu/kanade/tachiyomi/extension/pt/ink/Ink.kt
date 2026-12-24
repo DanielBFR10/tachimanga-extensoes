@@ -29,19 +29,21 @@ import okhttp3.OkHttpClient
 abstract class Ink : KeiSource() {
     override val imageFetch = Fetch.NONE
 
-    private val universe: String
-        get() = when (name) {
-            "Ink — Marvel" -> "marvel"
-            "Ink — DC" -> "dc"
-            "Ink — Star Wars" -> "starwars"
-            "Ink — Disney" -> "disney"
-            "Ink — Turma da Mônica" -> "monica"
-            "Ink — Mangás" -> "manga"
+    private val universes = listOf("marvel", "dc", "starwars", "disney", "monica", "manga")
+
+    private val universe: String?
+        get() = when (name.substringAfterLast(' ').lowercase()) {
+            "dc" -> "dc"
+            "wars" -> "starwars"
+            "disney" -> "disney"
+            "mônica" -> "monica"
+            "mangás" -> "manga"
+            "tudo" -> null
             else -> "marvel"
         }
 
     override fun getHomeUrl(): String = siteUrl("arcos").toHttpUrl().newBuilder()
-        .addQueryParameter("universe", universe)
+        .apply { universe?.let { addQueryParameter("universe", it) } }
         .build()
         .toString()
 
@@ -63,12 +65,17 @@ abstract class Ink : KeiSource() {
     override suspend fun getSearchMangaList(page: Int, query: String, filters: FilterList): MangasPage = getArcList(page, query)
 
     private suspend fun getArcList(page: Int, query: String): MangasPage {
+        val shelves = (universe?.let(::listOf) ?: universes).map { getShelfPage(page, query, it) }
+        return MangasPage(shelves.flatMap { it.mangas }.distinctBy { it.url }, shelves.any { it.hasNextPage })
+    }
+
+    private suspend fun getShelfPage(page: Int, query: String, shelf: String): MangasPage {
         val limit = 60
         val offset = (page - 1).coerceAtLeast(0) * limit
         val url = apiUrl("arcs").newBuilder()
             .addQueryParameter("limit", limit.toString())
             .addQueryParameter("offset", offset.toString())
-            .addQueryParameter("universe", universe)
+            .addQueryParameter("universe", shelf)
             .apply { if (query.isNotBlank()) addQueryParameter("q", query.trim()) }
             .build()
 
@@ -124,7 +131,7 @@ abstract class Ink : KeiSource() {
             val url = apiUrl("arcs", key).newBuilder()
                 .addQueryParameter("limit", limit.toString())
                 .addQueryParameter("offset", offset.toString())
-                .addQueryParameter("universe", universe)
+                .apply { universe?.let { addQueryParameter("universe", it) } }
                 .build()
             val details = try {
                 client.get(url, Fetch.XHR).parseAs<JsonObject>()
@@ -210,4 +217,3 @@ abstract class Ink : KeiSource() {
 
     private fun JsonObject.int(name: String): Int? = this[name]?.jsonPrimitive?.intOrNull
 }
-
