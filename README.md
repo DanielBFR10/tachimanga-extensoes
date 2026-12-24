@@ -10,3 +10,7 @@ Os índices são separados para manter o certificado original de cada extensão.
 https://raw.githubusercontent.com/DanielBFR10/tachimanga-extensoes/main/index.pb
 
 A loja unificada usa um certificado diferente dos indices individuais.
+
+## Verificação pós-publicação
+
+Após criar a GitHub Release e enviar o índice, execute: `python verificar-publicacao.py Ink 1.6.8`. Use a versão recém-publicada. A publicação só deve ser anunciada como disponível no app depois que o link fixo servir a versão e o JAR corresponder ao artefato publicado. Não trocar a URL para contornar cache.
