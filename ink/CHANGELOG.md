@@ -27,3 +27,7 @@ Fonte Ink com todas as estantes, seis fontes anteriores preservadas e icone inco
 ## 1.6.7
 
 Inclui a capa no icone de 48 px; os cinco tamanhos foram verificados no JAR.
+
+## 1.6.8
+
+Novo icone de Hellblazer nos cinco tamanhos e no indice unificado.
