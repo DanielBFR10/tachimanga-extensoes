@@ -23,3 +23,7 @@ Não foram encontrados binários, código-fonte ou notas confiáveis das versõe
 ## 1.6.6
 
 Fonte Ink com todas as estantes, seis fontes anteriores preservadas e icone incorporado ao JAR.
+
+## 1.6.7
+
+Inclui a capa no icone de 48 px; os cinco tamanhos foram verificados no JAR.
