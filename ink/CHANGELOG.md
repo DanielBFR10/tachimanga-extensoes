@@ -34,3 +34,6 @@ Novo icone de Hellblazer nos cinco tamanhos e no indice unificado.
 
 ## 1.6.9
 - Padroniza os cinco icones internos em PNG RGBA, sem mudar o codigo das fontes.
+
+## 1.6.10
+- Isola classes internas do Ink para evitar conflito com Jon Domingues; IDs e assinatura preservados.
