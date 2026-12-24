@@ -5,6 +5,7 @@ Em **Extension stores → + → By URL**, cole o endereço da loja desejada:
 
 - **Ink:** `https://raw.githubusercontent.com/DanielBFR10/tachimanga-extensoes/refs/heads/main/lojas/ink/index.pb`
 - **Jon Domingues:** `https://raw.githubusercontent.com/DanielBFR10/tachimanga-extensoes/refs/heads/main/lojas/jondomingues/index.pb`
+- **Sakura Mangás:** `https://raw.githubusercontent.com/DanielBFR10/tachimanga-extensoes/refs/heads/main/lojas/sakuramangas/index.pb`
 
 Cadastre uma vez. As novas versões são publicadas nesses mesmos endereços; não use o link da GitHub Release no app. Se já usa a loja unificada, pode mantê-la em vez de cadastrar as duas separadas.
 
