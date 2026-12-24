@@ -34,3 +34,10 @@ Após criar a GitHub Release e enviar o índice, execute: `python verificar-publ
 Essas lojas usam os mesmos pacotes e a mesma assinatura da loja unificada.
 Os links anteriores continuam disponiveis. Depois de atualizar o indice unificado,
 rode `python separar-lojas.py` e publique os dois indices derivados no mesmo commit.
+
+## Sakura Mangás (experimental)
+
+- [Projeto, auditoria e instruções](sakuramangas/README.md)
+- [JAR para teste no TachiManga](sakuramangas/tachiyomi-pt.sakuramangas-v1.6.0.jar)
+
+Esta fonte ainda não está na loja: a execução no iPhone precisa ser verificada e capítulos recentes criptografados não são lidos.
