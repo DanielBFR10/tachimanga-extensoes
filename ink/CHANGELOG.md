@@ -31,3 +31,6 @@ Inclui a capa no icone de 48 px; os cinco tamanhos foram verificados no JAR.
 ## 1.6.8
 
 Novo icone de Hellblazer nos cinco tamanhos e no indice unificado.
+
+## 1.6.9
+- Padroniza os cinco icones internos em PNG RGBA, sem mudar o codigo das fontes.

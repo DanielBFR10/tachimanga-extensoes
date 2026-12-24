@@ -42,9 +42,9 @@ def unified(cert):
   ext=b''
   for k,v in fields(item):
    if k==3:
-    v=b''.join(f(a,b'' if a==1 else b.replace(b'/main/jar/',b'/main/loja/jar/').replace(b'1.6.3',b'1.6.8' if slug=='ink' else b'1.6.6') if a==501 else b.replace(b'.png',b'_icone_hellblazer_v03.png' if slug=='ink' else b'_icone_capa_v02.png')) for a,b in fields(v))
-   elif k==5:v=106008 if slug=='ink' else 106006
-   elif k==6:v=b'1.6.8' if slug=='ink' else b'1.6.6'
+    v=b''.join(f(a,b'' if a==1 else b.replace(b'/main/jar/',b'/main/loja/jar/').replace(b'1.6.3',b'1.6.9' if slug=='ink' else b'1.6.7') if a==501 else b.replace(b'.png',b'_icone_hellblazer_v03.png' if slug=='ink' else b'_icone_capa_v02.png')) for a,b in fields(v))
+   elif k==5:v=106009 if slug=='ink' else 106007
+   elif k==6:v=b'1.6.9' if slug=='ink' else b'1.6.7'
    elif k==8 and slug=='jondomingues':v=b''.join(f(a,b'pt-BR' if a==3 else b) for a,b in fields(v))
    ext+=f(k,v)
   if slug=='ink':ext+=f(8,f(1,7550547644714978956)+f(2,'Ink — Tudo')+f(3,'pt-BR')+f(4,'https://www.ink.app.br'))
