@@ -16,3 +16,14 @@ O JAR é o arquivo destinado ao TachiManga no iPhone. O APK é destinado a aplic
 Baseado no [rascunho público de Starmania](https://github.com/keiyoushi/extensions-source/pull/20918), publicado sob a licença Apache-2.0 do projeto Keiyoushi. Esta cópia adapta o código à API atual `KeiSource`, remove a dependência do Cronet e adiciona paginação ao catálogo.
 
 O projeto completo está no diretório `src/pt/sakuramangas` da árvore de compilação. O arquivo `AUDITORIA.md` registra o que foi observado e o que ainda precisa ser comprovado.
+
+## Teste no iPhone
+
+1. Baixe o [JAR experimental](tachiyomi-pt.sakuramangas-v1.6.0.jar) pelo botão de download do GitHub.
+2. No TachiManga, abra **Browser → Extensions** e use a opção de adicionar extensão por arquivo. Escolha o `.jar` salvo no app Arquivos.
+3. Abra **Sakura Mangás (experimental)** e confira catálogo, pesquisa, lista completa de capítulos e um capítulo antigo. Um capítulo recente em `.bin` deve mostrar a mensagem de não suportado.
+4. Se o iPhone mostrar o JAR como ZIP no app Arquivos, preserve o nome com final `.jar` e importe o arquivo dentro do TachiManga; o JAR é um contêiner ZIP e não precisa ser descompactado.
+
+SHA-256 do JAR publicado: `CC0C78B7E1CA3C7686DADA55E5FFFA5F43E4C3A4C243B8A4C421177118183A4E`.
+
+A checagem sintática dos scripts e a compilação de release passaram. O lint do Android não concluiu porque dependências do Google não estavam disponíveis na rede deste ambiente. Isso não substitui um teste no iPhone.
