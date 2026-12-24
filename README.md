@@ -7,7 +7,7 @@ Em **Extension stores → + → By URL**, cole o endereço da loja desejada:
 - **Jon Domingues:** `https://raw.githubusercontent.com/DanielBFR10/tachimanga-extensoes/refs/heads/main/lojas/jondomingues/index.pb`
 - **Sakura Mangás:** `https://raw.githubusercontent.com/DanielBFR10/tachimanga-extensoes/refs/heads/main/lojas/sakuramangas/index.pb`
 
-Cadastre uma vez. As novas versões são publicadas nesses mesmos endereços; não use o link da GitHub Release no app. Se já usa a loja unificada, pode mantê-la em vez de cadastrar as duas separadas.
+Cadastre uma vez. As novas versões são publicadas nesses mesmos endereços; não use o link da GitHub Release no app. Se já usa a loja unificada, pode mantê-la em vez de cadastrar as lojas individualmente.
 
 ## Índices legados
 
@@ -39,6 +39,6 @@ rode `python separar-lojas.py` e publique os dois indices derivados no mesmo com
 ## Sakura Mangás (experimental)
 
 - [Projeto, auditoria e instruções](sakuramangas/README.md)
-- [Baixar JAR experimental v1.6.1 para TachiManga](https://github.com/DanielBFR10/tachimanga-extensoes/releases/download/sakuramangas-v1.6.1/tachiyomi-pt.sakuramangas-v1.6.1.jar)
+- [Baixar JAR experimental v1.6.2 para TachiManga](https://github.com/DanielBFR10/tachimanga-extensoes/releases/download/sakuramangas-v1.6.2/tachiyomi-pt.sakuramangas-v1.6.2.jar)
 
-Esta fonte ainda não está na loja: a execução no iPhone precisa ser verificada e capítulos recentes criptografados não são lidos.
+A loja fixa da Sakura está disponível. O teste no iPhone ainda precisa ser confirmado, e capítulos recentes criptografados não são lidos.
