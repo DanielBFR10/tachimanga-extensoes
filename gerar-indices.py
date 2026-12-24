@@ -42,7 +42,9 @@ def unified(cert):
   ext=b''
   for k,v in fields(item):
    if k==3:
-    v=b''.join(f(a,b'' if a==1 else b.replace(b'/main/jar/',b'/main/loja/jar/') if a==501 else b) for a,b in fields(v))
+    v=b''.join(f(a,b'' if a==1 else b.replace(b'/main/jar/',b'/main/loja/jar/').replace(b'1.6.3',b'1.6.4') if a==501 else b.replace(b'.png',b'_icone_capa_v02.png')) for a,b in fields(v))
+   elif k==5:v=106004
+   elif k==6:v=b'1.6.4'
    ext+=f(k,v)
   result+=f(1,ext)
  Path('index.pb').write_bytes(pack(f(1,'Tachimanga Extensoes')+f(2,'EXT')+f(3,cert)+f(4,f(1,'https://github.com/DanielBFR10/tachimanga-extensoes'))+f(5,base+'icon/jondomingues.png')+f(101,result)))
