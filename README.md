@@ -39,6 +39,6 @@ rode `python separar-lojas.py` e publique os dois indices derivados no mesmo com
 ## Sakura Mangás (experimental)
 
 - [Projeto, auditoria e instruções](sakuramangas/README.md)
-- [Baixar JAR experimental v1.6.5 para TachiManga](https://github.com/DanielBFR10/tachimanga-extensoes/releases/download/sakuramangas-v1.6.5/tachiyomi-pt.sakuramangas-v1.6.5.jar)
+- [Baixar JAR experimental v1.6.6 para TachiManga](https://github.com/DanielBFR10/tachimanga-extensoes/releases/download/sakuramangas-v1.6.6/tachiyomi-pt.sakuramangas-v1.6.6.jar)
 
 A loja fixa da Sakura está disponível. O teste no iPhone ainda precisa ser confirmado, e capítulos recentes criptografados não são lidos.

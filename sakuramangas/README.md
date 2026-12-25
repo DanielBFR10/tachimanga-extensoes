@@ -4,7 +4,7 @@ Fonte em desenvolvimento para `https://sakuramangas.org`. O catálogo, a pesquis
 
 ## Estado
 
-- JAR e APK v1.6.5: compilados localmente; `lintRelease` passou com zero erros e sete avisos preexistentes.
+- JAR e APK v1.6.6: compilados localmente; `lintRelease` passou com zero erros e sete avisos preexistentes.
 - Funcionamento no TachiManga do iPhone: ainda não verificado em um aparelho.
 - Capítulos recentes servidos pelo site como arquivos `.bin` criptografados: não suportados por esta versão. A extensão mostra um erro em vez de uma página vazia.
 - O site pode exigir verificação humana ou limitar temporariamente o acesso após muitas consultas.
@@ -19,13 +19,13 @@ O projeto completo está no diretório `src/pt/sakuramangas` da árvore de compi
 
 ## Teste no iPhone
 
-1. Baixe o [JAR experimental v1.6.5 — download direto](https://github.com/DanielBFR10/tachimanga-extensoes/releases/download/sakuramangas-v1.6.5/tachiyomi-pt.sakuramangas-v1.6.5.jar) pelo link direto. O endereço fica fixado no commit que adicionou o JAR.
+1. Baixe o [JAR experimental v1.6.6 — download direto](https://github.com/DanielBFR10/tachimanga-extensoes/releases/download/sakuramangas-v1.6.6/tachiyomi-pt.sakuramangas-v1.6.6.jar) pelo link direto. O endereço fica fixado no commit que adicionou o JAR.
 2. No TachiManga, abra **Browser → Extensions** e use a opção de adicionar extensão por arquivo. Escolha o `.jar` salvo no app Arquivos.
 3. Abra **Sakura Mangás (experimental)** e confira catálogo, pesquisa, lista completa de capítulos e um capítulo antigo. Um capítulo recente em `.bin` deve mostrar a mensagem de não suportado.
 4. Se o iPhone mostrar o JAR como ZIP no app Arquivos, preserve o nome com final `.jar` e importe o arquivo dentro do TachiManga; o JAR é um contêiner ZIP e não precisa ser descompactado.
 
 O download público foi conferido e seu hash corresponde ao artefato compilado.
 
-SHA-256 do JAR v1.6.5: `E4500A27D8977EB896A5C523A34F67B3BFACEDCC19E892D97033A7A3D3F17A23`.
+SHA-256 do JAR v1.6.6: `081CB8E2F942A014E14A2B3EB1FCFBE683D0C9C81BF7F894AC95F22365892DB6`.
 
 A compilação de release e o lint passaram. A correção da lista de capítulos ainda precisa de confirmação no TachiManga do iPhone.
